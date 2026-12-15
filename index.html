@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nimba Livraison, un service de livraison simple, rapide et fiable.">
+  <title>Nimba Livraison | La logistique qui vous rapproche</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <a class="logo" href="#accueil" aria-label="Nimba Livraison, accueil"><span class="logo-mark">N</span> Nimba<span>Livraison</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <nav id="navigation" class="navigation" aria-label="Navigation principale">
+      <a href="#services">Services</a><a href="#fonctionnement">Comment ça marche</a><a href="#contact">Contact</a>
+      <a class="button button-small" href="#contact">Nous contacter</a>
+    </nav>
+  </header>
+  <main id="contenu">
+    <section class="hero" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow">Votre partenaire de proximité</p>
+        <h1>La logistique qui vous <span>rapproche.</span></h1>
+        <p class="hero-text">Envoyez et recevez vos colis plus simplement. Nimba Livraison vous accompagne avec un service pratique, attentif et fiable.</p>
+        <a class="button" href="#contact">Parlons de votre livraison <span aria-hidden="true">→</span></a>
+        <p class="hero-note">Simple · Pratique · Proche de vous</p>
+      </div>
+      <div class="hero-art" role="img" aria-label="Illustration d'un colis prêt à être livré">
+        <div class="sun"></div><div class="parcel"><span> N </span></div>
+        <div class="route route-one"></div><div class="route route-two"></div>
+        <div class="art-label">Votre colis, notre priorité</div>
+      </div>
+    </section>
+    <section class="section" id="services">
+      <div class="section-heading"><p class="eyebrow">Nos services</p><h2>La livraison en toute simplicité</h2><p>Une expérience pensée pour faciliter vos envois au quotidien.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon" aria-hidden="true">📦</div><h3>Envoi de colis</h3><p>Préparez vos envois et confiez vos colis à notre service de livraison.</p></article>
+        <article class="feature-card"><div class="feature-icon" aria-hidden="true">🧭</div><h3>Suivi pratique</h3><p>Gardez une meilleure visibilité sur l'évolution de vos livraisons.</p></article>
+        <article class="feature-card"><div class="feature-icon" aria-hidden="true">🤝</div><h3>Accompagnement</h3><p>Une équipe à votre écoute pour vous accompagner à chaque étape.</p></article>
+      </div>
+    </section>
+    <section class="process-section" id="fonctionnement">
+      <div class="process-intro"><p class="eyebrow">Comment ça marche</p><h2>Trois étapes pour avancer.</h2><p>Un parcours clair pour organiser votre livraison sans complication.</p></div>
+      <div class="steps">
+        <article class="step"><span>01</span><div><h3>Préparez</h3><p>Rassemblez les informations nécessaires concernant votre colis.</p></div></article>
+        <article class="step"><span>02</span><div><h3>Confiez</h3><p>Contactez notre équipe pour organiser la prise en charge.</p></div></article>
+        <article class="step"><span>03</span><div><h3>Suivez</h3><p>Restez informé et contactez-nous si vous avez une question.</p></div></article>
+      </div>
+    </section>
+    <section class="about-section">
+      <div class="about-badge" aria-hidden="true">N</div>
+      <div><p class="eyebrow">Notre engagement</p><h2>La proximité au cœur de chaque livraison.</h2><p>Nous croyons qu'un bon service de livraison repose sur la confiance, la communication et le respect des engagements.</p></div>
+    </section>
+    <section class="contact-section" id="contact">
+      <div><p class="eyebrow">Restons en contact</p><h2>Un projet de livraison ?</h2><p>Écrivez-nous. Notre équipe pourra échanger avec vous sur votre besoin.</p></div>
+      <form id="contact-form">
+        <label for="name">Votre nom</label><input id="name" name="name" autocomplete="name" required>
+        <label for="email">Votre adresse e-mail</label><input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="message">Votre message</label><textarea id="message" name="message" rows="4" required></textarea>
+        <button class="button" type="submit">Préparer mon message</button>
+        <p class="form-note" id="form-note" aria-live="polite">Le formulaire prépare un e-mail dans votre application de messagerie.</p>
+      </form>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="logo footer-logo" href="#accueil"><span class="logo-mark">N</span> Nimba<span>Livraison</span></a><p>La logistique qui vous rapproche.</p><small>© <span id="year"></span> Nimba Livraison. Tous droits réservés.</small></footer>
+</body>
+</html>
